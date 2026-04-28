@@ -6,7 +6,7 @@ RUN npm install
 
 COPY . .
 
-ARG REACT_APP_API_URL=http://localhost:8000/api/v1
+ARG REACT_APP_API_URL=https://payout-engine-production-23ec.up.railway.app/api/v1
 ENV REACT_APP_API_URL=$REACT_APP_API_URL
 
 RUN npm run build
